@@ -4,7 +4,7 @@
 미니 프로젝트(통계분석) → 중간 프로젝트(선형회귀) → 최종 프로젝트(머신러닝) 순서로 분석 범위를 넓혀 갔습니다.
 
 > 팀원 실명은 본인(성지혜)을 제외하고 `팀원A·B·C`로, API 키와 개인 PC 경로는 마스킹했습니다.
-> 원본·가공 데이터는 저장소에 포함하지 않았으며, 출처는 각 프로젝트 README에 적었습니다.
+> 출처는 각 프로젝트 README에 적었습니다.
 
 ## 프로젝트 요약
 
@@ -22,7 +22,7 @@
 | 데이터 수집       | Open API (네이버 데이터랩, 도서관정보나루, 공공데이터포털/한국관광공사), requests, urllib             |
 | 통계 분석         | SciPy, statsmodels, Pingouin (상관분석, t검정, Mann-Whitney U, Welch ANOVA, OLS 회귀, 회귀 가정 진단) |
 | 머신러닝·해석    | scikit-learn, XGBoost, LightGBM, CatBoost, SHAP                                                       |
-| 시각화            | Matplotlib, Seaborn, Tableau·QGIS(수원 프로젝트) [확인 필요]                                         |
+| 시각화            | Matplotlib, Seaborn, Tableau·QGIS(수원 프로젝트)                                                    |
 | 환경              | Jupyter Notebook                                                                                      |
 
 ## 저장소 구조
